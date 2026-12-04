@@ -2,13 +2,13 @@
 
 **Computer Science student at The National University of Malaysia – Qatar (UKM)** · Doha, Qatar 🇶🇦
 
-I like building practical software and working with data, and I'm especially interested in **AI/ML** and **data analytics**.
+I like building practical software and working with data.
 
 ### 🔭 About me
 - 🎓 BSc (Hons) Computer Science, UKM Qatar (2025–2029)
 - 🤖 Former **AI & ML Intern** at GeniusHub
 - 🏆 **QCPC / ICPC Qatar 2026** contestant with team *Code Catalysts*
-- 📊 1st place for best analysis in my statistics course project (Qatar ministry dataset)
+- 📊 1st place for best analysis in my statistics course project 
 - 🌐 I speak Arabic, English and French
 
 ### 🛠️ Tech stack
