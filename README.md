@@ -28,7 +28,7 @@ I like building practical software and working with data.
 | Project | Description | Tech |
 |---|---|---|
 | [Football Analytics Dashboard](https://github.com/dhilalahm/football-analytics-dashboard) | Dashboard for exploring and visualising football stats | Python |
-| Licence Hub(https://github.com/dhilalahm/licence-hub)| Software licence ordering system | PHP, MySQL |
+| [Licence Hub](https://github.com/dhilalahm/licence-hub)| Software licence ordering system | PHP, MySQL |
 | Banking System | Console banking app built with OOP principles | Java |
 
 ### 📫 Contact
